@@ -110,3 +110,5 @@ module.exports['ethereum'] = {
         api.add([yusd_config['ethereum'], vyusd_config['ethereum'], yeth_config['ethereum'], vyeth_config['ethereum'], ybtc_config['ethereum'], vybtc_config['ethereum']], [supply, supplyVyusd, supplyYeth, supplyVyeth, supplyYbtc, supplyVybtc]);
     }
 }
+
+module.exports.name = 'yptmh'
